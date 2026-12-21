@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ARISE 2027: Workshop on Autonomous Research – Infrastructure and Systems Engineering at ACM SIGMETRICS.">
+<title>ARISE 2027 | Autonomous Research, Infrastructure & Systems Engineering</title>
+<style>
+:root{--ink:#102038;--muted:#596b7d;--navy:#0b1627;--teal:#087f7b;--lime:#c7ef9e;--paper:#f6f8f5;--line:#dce5e4}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}a{color:inherit}header{background:var(--navy);color:#fff}.wrap{max-width:1200px;margin:auto;padding:0 32px}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:24px;font-weight:800;letter-spacing:.14em;text-decoration:none}.brand span{color:var(--lime)}nav{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:600;color:#c6d4dc}nav a{text-decoration:none}nav a:hover{color:#fff}.nav-cta{border:1px solid #6f8c92;border-radius:4px;padding:9px 14px}.hero{overflow:hidden;background:radial-gradient(ellipse at 83% 43%,#193d45 0,transparent 38%),var(--navy);color:#f6faf8}.hero-grid{padding-top:82px;padding-bottom:90px}.eyebrow{text-transform:uppercase;letter-spacing:.17em;font-size:11px;font-weight:800;color:#9ee3ca}.hero h1{font-size:clamp(46px,6vw,78px);line-height:1.03;letter-spacing:-.055em;margin:24px 0}.hero h1 em{color:var(--lime);font-style:normal}.hero-text{color:#b9cbd2;font-size:17px;max-width:565px}.event{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 32px;color:#e2edeb;font-size:13px;font-weight:650}.event span+span:before{content:'·';margin-right:12px;color:#79aaa1}.button{display:inline-block;text-decoration:none;border-radius:4px;padding:12px 18px;font-size:13px;font-weight:750;background:var(--lime);color:#10231d}.button.secondary{background:transparent;border:1px solid #6c858b;color:#f5faf9;margin-left:8px}.band{background:#e6f1e9;border-bottom:1px solid #d1e4d9}.band-inner{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:20px;padding-bottom:20px;font-size:13px}.band strong{color:#164b41}.band a{color:#146c62;font-weight:700}.section{padding:100px 0}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:var(--teal);margin:0 0 14px}.section h2{font-size:clamp(32px,4vw,46px);line-height:1.13;letter-spacing:-.035em;margin:0 0 22px}.lead{font-size:18px;color:var(--muted);max-width:760px}.intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:100px}.intro p{margin-top:0;color:var(--muted)}.statements{border-top:1px solid var(--line);margin-top:34px}.statement{padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:20px;font-size:14px}.statement b{color:var(--teal)}.topics{background:#eaf0ee}.topics-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:35px}.topics-head p{max-width:430px;color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:#fff;border:1px solid #dce7e3;border-radius:6px;padding:23px;min-height:213px}.num{font-size:11px;font-weight:800;letter-spacing:.1em;color:#55948b}.card h3{font-size:16px;line-height:1.3;margin:22px 0 10px}.card p{font-size:13px;color:var(--muted);margin:0}.call{background:#10243a;color:white}.call-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}.call .kicker{color:#a7dec5}.call p{color:#c4d1d6}.call-box{border:1px solid #40576a;border-radius:6px;padding:26px;background:#172f43}.call-box h3{margin:0 0 12px}.call-box ul{margin:0;padding-left:19px;color:#d0dcdd;font-size:14px}.status{display:inline-block;margin-top:20px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#bde9a3}.dates{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:35px}.date{padding:22px;border-top:2px solid #80bfad;background:#fff}.date small{display:block;color:var(--muted);font-size:12px}.date b{display:block;margin-top:8px}.people{background:#fff}.people-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 30px;margin-top:35px}.person{padding:20px 0;border-top:1px solid var(--line)}.person h3{font-size:16px;margin:0}.person p{color:var(--muted);font-size:13px;margin:3px 0}.foot{background:var(--navy);color:#becdd0;padding:46px 0}.foot-inner{display:flex;justify-content:space-between;gap:30px;align-items:center}.foot p{font-size:12px;margin:5px 0}.foot a{color:#d1eed1}a:focus-visible{outline:3px solid #e4aa41;outline-offset:4px}@media(max-width:850px){nav{gap:14px}nav a:not(.nav-cta){display:none}.intro,.call-grid{grid-template-columns:1fr;gap:42px}.hero-grid{padding-top:55px}.cards{grid-template-columns:repeat(2,1fr)}.topics-head{display:block}.people-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:540px){.wrap{padding-left:20px;padding-right:20px}.hero h1{font-size:clamp(36px,9.5vw,48px)}.hero-grid{padding-bottom:60px}.section{padding:70px 0}.cards,.dates,.people-grid{grid-template-columns:1fr}.card{min-height:auto}.band-inner,.foot-inner{align-items:start;flex-direction:column}.button.secondary{margin:10px 0 0}.event span+span:before{margin-right:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hero {
+  --hero-text: #d9eae7;
+  --hero-muted: #b9cbd2;
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 77% 36%, #1a464f 0, transparent 48%),
+    radial-gradient(ellipse at 100% 95%, #263454 0, transparent 32%),
+    var(--navy);
+}
+
+.hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  background-image:
+    linear-gradient(#b7e8db0d 1px, transparent 1px),
+    linear-gradient(90deg, #b7e8db0d 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: linear-gradient(90deg, transparent 10%, #000 73%);
+}
+
+.workshop-name {
+  margin: 0;
+  color: var(--hero-text);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.conference-affiliation {
+  margin: 6px 0 0;
+  font-size: 13px;
+  text-transform: none;
+  letter-spacing: .02em;
+}
+
+.conference-affiliation a {
+  text-underline-offset: 3px;
+}
+
+.hero-text {
+  color: var(--hero-muted);
+}
+
+.hero-copy {
+  max-width: 940px;
+}
+
+.research-example {
+  padding-top: 0;
+}
+
+.research-story {
+  --story-border: #cbdad7;
+  --story-active: #086f66;
+  --story-active-bg: #e5f2eb;
+  --story-wait: #74521f;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(245px, 1fr);
+  margin: 0;
+  border: 1px solid var(--story-border);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.story-diagram {
+  position: relative;
+  min-width: 0;
+  padding: clamp(12px, 2.7vw, 28px);
+  border-radius: 8px 0 0 8px;
+  background: #f7faf8;
+}
+
+.story-controls-layer, .story-execution-layer, .story-evidence-layer {
+  display: grid;
+  gap: 9px;
+}
+
+.story-controls-layer {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.3fr) minmax(0, .85fr);
+}
+
+.story-execution-layer {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.16fr) minmax(0, 1fr);
+  margin-block: 9px;
+  align-items: start;
+}
+
+.story-evidence-layer { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+
+.gpu-workers {
+  display: grid;
+  gap: 7px;
+  align-self: stretch;
+}
+
+.story-node {
+  position: relative;
+  min-width: 0;
+  padding: 9px;
+  border: 1px solid var(--story-border);
+  border-radius: 5px;
+  background: #fff;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+
+.story-node[data-highlight="true"] {
+  border-color: var(--story-active);
+  background: var(--story-active-bg);
+}
+
+.story-node[data-worker-state="offline"] {
+  border-color: #cf977e;
+  background: #fcf1e8;
+}
+
+.story-node h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+.story-node > p {
+  margin: 4px 0 0;
+  color: #456066;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.story-node .story-question,
+.story-node .story-hypothesis {
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.story-node[data-worker-state="offline"] > p { color: #85432d; }
+
+.story-tray {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 4px;
+  min-height: 29px;
+  margin: 7px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.story-node[data-node="scheduler"] .story-tray { min-height: 63px; }
+
+.story-process {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+  align-items: baseline;
+  max-width: 100%;
+  border-radius: 4px;
+  padding: 4px 5px;
+  color: var(--process-ink);
+  background: var(--process-bg);
+  font-size: 11px;
+  line-height: 1.25;
+}
+
+[data-process="a"] { --process-ink: #563578; --process-bg: #f0e9f8; }
+[data-process="b"] { --process-ink: #16594e; --process-bg: #dbefe6; }
+[data-process="c"] { --process-ink: #315371; --process-bg: #e6edf6; }
+
+.story-process strong { white-space: nowrap; }
+.story-process[hidden] { display: none; }
+
+.story-checkpoint {
+  margin-top: 7px;
+  padding: 5px 6px;
+  border: 1px dashed #438b73;
+  border-radius: 4px;
+  color: #16594e;
+  background: #e5f3ea;
+  font-size: 11px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.story-checkpoint[data-incoming] { visibility: hidden; }
+
+.story-transfer {
+  position: absolute;
+  z-index: 3;
+  width: max-content;
+  max-width: 110px;
+  padding: 4px 6px;
+  border: 1px solid #438b73;
+  border-radius: 4px;
+  background: #dbefe6;
+  color: #16594e;
+  font-size: 11px;
+  font-weight: 750;
+  line-height: 1.25;
+  pointer-events: none;
+}
+
+.story-evaluation {
+  margin-top: 11px;
+  border: 1px solid var(--story-border);
+  border-radius: 5px;
+  background: #fff;
+}
+
+.story-evaluation table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.story-evaluation caption {
+  padding: 9px 8px 6px;
+  text-align: left;
+  font-weight: 700;
+}
+
+.story-evaluation th, .story-evaluation td {
+  padding: 6px 8px;
+  text-align: left;
+  vertical-align: top;
+  border-top: 1px solid var(--story-border);
+}
+
+.story-evaluation thead th { color: #456066; }
+.story-evaluation th[scope="row"] { color: var(--process-ink); }
+.story-evaluation .kept { color: #145d4d; font-weight: 750; }
+.story-evaluation .rejected { color: #963c31; font-weight: 750; }
+
+.story-narration {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding: clamp(16px, 3vw, 32px);
+  border-inline-start: 1px solid var(--story-border);
+}
+
+.story-progress {
+  margin: 0 0 5px;
+  color: var(--story-active);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.story-caption h3 {
+  margin: 0 0 8px;
+  font-size: clamp(19px, 2.5vw, 25px);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+}
+
+.story-summary {
+  margin: 0;
+  min-height: 6.6em;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.story-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.story-controls[hidden] { display: none; }
+
+.story-controls button {
+  min-height: 44px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.story-controls button:focus-visible {
+  outline: 2px solid var(--story-active);
+  outline-offset: 2px;
+}
+
+.story-play { grid-column: 1 / -1; }
+
+.story-timer {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 5px;
+  color: #456066;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.story-timer[hidden] { visibility: hidden; }
+
+.story-timer-track {
+  height: 5px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--story-border);
+}
+
+.story-timer-fill {
+  height: 100%;
+  background: var(--story-active);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.story-step-button {
+  padding: 8px 9px;
+  border: 1px solid var(--story-border);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.story-step-button:hover:not(:disabled) { background: #f0f5f2; }
+.story-step-button:disabled { opacity: .55; cursor: default; }
+
+@media (max-width: 780px) {
+  .research-story { grid-template-columns: 1fr; }
+  .story-diagram { border-radius: 8px 8px 0 0; }
+  .story-narration { border-inline-start: 0; border-block-start: 1px solid var(--story-border); }
+  .story-summary { min-height: 4.95em; }
+}
+
+@media (max-width: 530px) {
+  .story-controls-layer { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .story-node[data-node="researcher"] { grid-column: 1 / -1; }
+  .story-execution-layer { grid-template-columns: 1fr; }
+  .gpu-workers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .story-node[data-node="scheduler"] .story-tray { min-height: 29px; }
+  .story-summary { min-height: 6.6em; }
+  .story-evaluation th, .story-evaluation td { padding-inline: 5px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-node { transition: none; }
+  .story-timer-track { visibility: hidden; }
+}
+
+.agenda {
+  background: #eaf0ee;
+}
+
+.agenda-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+  gap: clamp(24px, 5vw, 72px);
+  align-items: start;
+}
+
+.agenda-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 2px solid #80bfad;
+  background: #fff;
+}
+
+.agenda-table th,
+.agenda-table td {
+  padding: 12px clamp(12px, 2.5vw, 24px);
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.agenda-table thead th {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.agenda-table tbody th {
+  font-weight: 650;
+}
+
+.agenda-table tr > :last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.agenda-table td {
+  color: var(--teal);
+  font-weight: 700;
+}
+
+.call .agenda-link {
+  color: var(--lime);
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 720px) {
+  .agenda-layout { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#top" aria-label="ARISE home">ARISE<span>.</span></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#topics">Topics</a><a href="#contribute">Contribute</a><a href="#dates">Dates</a><a href="#agenda">Agenda</a><a href="#organizers">Organizers</a><a class="nav-cta" href="https://www.sigmetrics.org/sigmetrics2027/">SIGMETRICS 2027 ↗</a></nav></div></header>
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="workshop-name">Workshop on Autonomous Research – Infrastructure and Systems Engineering</p>
+      <p class="eyebrow conference-affiliation"><a href="https://www.sigmetrics.org/sigmetrics2027/">In conjunction with ACM SIGMETRICS 2027</a></p>
+      <h1>Building the systems behind <em>autonomous research.</em></h1>
+      <p class="hero-text">ARISE brings together researchers and practitioners to explore how systems schedule experiments, manage shared compute, recover from failures, and verify results at scale.</p>
+      <div class="event"><span>June 7, 2027</span><span>Atlanta, Georgia</span><span>Half-day workshop</span></div>
+      <a class="button" href="#about">Explore the workshop ↓</a>
+      <a class="button secondary" href="#contribute">Call for contributions ↗</a>
+    </div>
+  </div>
+</section>
+<div class="band"><div class="wrap band-inner"><div><strong>Join us at SIGMETRICS 2027.</strong> Submission details and deadlines are forthcoming.</div><a href="#dates">View important dates →</a></div></div>
+<section class="section" id="about"><div class="wrap intro"><div><p class="kicker">01 / About ARISE</p><h2>Research moves forward. Its infrastructure must keep up.</h2></div><div><p>Autonomous research systems can develop hypotheses, plan experiments, write code, run analyses, and propose next steps. Behind these capabilities are long-running, adaptive workflows that interact with literature, datasets, tools, and shared computing resources.</p><p>ARISE focuses on the systems questions that determine whether these workflows work in practice: how they use resources, recover from failures, preserve context and provenance, and produce reproducible results that people can trust.</p><div class="statements"><div class="statement"><b>01</b><span>Understand workload behavior, performance, and cost.</span></div><div class="statement"><b>02</b><span>Build reliable systems for running and coordinating experiments.</span></div><div class="statement"><b>03</b><span>Measure progress with scientific rigor and human oversight.</span></div></div></div></div></section>
+<section class="section research-example" id="research-run" aria-labelledby="story-title">
+  <div class="wrap">
+    <p class="kicker">Illustrative example</p>
+    <h2 id="story-title">Inside an autonomous research run</h2>
+    <figure class="research-story" aria-labelledby="story-title">
+      <div class="story-diagram" id="story-diagram" role="group" aria-label="Research question, processes, GPU workers, and experiment evidence">
+        <div class="story-controls-layer">
+          <div class="story-node" data-node="researcher" data-highlight="true">
+            <h3>Researcher</h3>
+            <p class="story-question">Can we train faster and still meet the same quality target?</p>
+          </div>
+          <div class="story-node" data-node="agent">
+            <h3>Research agent</h3>
+            <p data-agent-pending>Waiting for a research question</p>
+            <p class="story-hypothesis" data-hypothesis hidden>Hypothesis: Prefetching batches will reduce GPU idle time while preserving quality.</p>
+            <p data-candidate-plan hidden>A: Larger batches · B: Prefetch data · C: Baseline replay</p>
+          </div>
+          <div class="story-node" data-node="memory">
+            <h3>Research memory</h3>
+            <p data-note="memory">Prior baseline and quality target</p>
+          </div>
+        </div>
+        <div class="story-execution-layer">
+          <div class="story-node" data-node="scheduler">
+            <h3>Scheduler queue</h3>
+            <p data-note="scheduler">No processes queued yet</p>
+            <ul class="story-tray" data-slot="queue" aria-label="Queued processes">
+              <li class="story-process" data-process="a" hidden><strong>Process A</strong><span>Queued</span></li>
+              <li class="story-process" data-process="b" hidden><strong>Process B</strong><span>Queued</span></li>
+              <li class="story-process" data-process="c" hidden><strong>Process C</strong><span>Queued</span></li>
+            </ul>
+          </div>
+          <div class="gpu-workers" role="group" aria-label="GPU workers">
+            <div class="story-node" data-node="gpu1">
+              <h3>GPU 1</h3>
+              <p data-note="gpu1">Available</p>
+              <ul class="story-tray" data-slot="gpu1" aria-label="Processes on GPU 1"></ul>
+            </div>
+            <div class="story-node" data-node="gpu2">
+              <h3>GPU 2</h3>
+              <p data-note="gpu2">Available</p>
+              <ul class="story-tray" data-slot="gpu2" aria-label="Processes on GPU 2"></ul>
+              <div class="story-checkpoint" data-checkpoint-copy hidden>Copy of B’s checkpoint loaded</div>
+            </div>
+          </div>
+          <div class="story-node" data-node="checkpoint">
+            <h3>Checkpoint store</h3>
+            <p data-note="checkpoint">No checkpoint saved yet</p>
+            <div class="story-checkpoint" data-checkpoint hidden>B’s checkpoint · saved from GPU 1</div>
+          </div>
+        </div>
+        <div class="story-evidence-layer">
+          <div class="story-node" data-node="records">
+            <h3>Experiment records</h3>
+            <p data-note="records">Code, data, settings, and results</p>
+            <ul class="story-tray" data-slot="records" aria-label="Recorded processes"></ul>
+          </div>
+          <div class="story-node" data-node="evaluator">
+            <h3>Evaluator</h3>
+            <p data-note="evaluator">Compares time and quality against C</p>
+          </div>
+        </div>
+        <div class="story-evaluation" hidden>
+          <table>
+            <caption>Results against Process C</caption>
+            <thead><tr><th scope="col">Process</th><th scope="col">Time</th><th scope="col">Quality</th><th scope="col">Decision</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-process="a">A</th><td>Faster</td><td>Missed target</td><td class="rejected">Reject</td></tr>
+              <tr><th scope="row" data-process="b">B</th><td>Faster with recovery</td><td>Met target</td><td class="kept">Keep</td></tr>
+              <tr><th scope="row" data-process="c">C</th><td>Baseline</td><td>Met target</td><td>Reference</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <figcaption class="story-narration">
+        <div class="story-caption" id="story-caption" aria-live="polite" aria-atomic="true">
+          <p class="story-progress">Step 1 of 9</p>
+          <h3>Ask the research question</h3>
+          <p class="story-summary">The researcher sets two criteria: reduce training time and meet the existing quality target.</p>
+        </div>
+        <div class="story-controls" hidden>
+          <button class="story-step-button story-back" type="button" aria-controls="story-diagram story-caption" disabled>← Back</button>
+          <button class="story-step-button story-next" type="button" aria-controls="story-diagram story-caption">Next →</button>
+          <button class="button story-play" type="button" aria-controls="story-diagram story-caption">Play example</button>
+          <div class="story-timer" hidden>
+            <span class="story-timer-label">Next step in 5s</span>
+            <div class="story-timer-track" aria-hidden="true"><div class="story-timer-fill"></div></div>
+          </div>
+        </div>
+        <noscript><p>The agent hypothesizes that prefetching batches will save GPU time while preserving quality. It tests larger batches (A) and prefetching (B) against a baseline replay (C). B saves a checkpoint from GPU 1. When the machine hosting GPU 1 crashes, the scheduler puts B back in the queue. GPU 2 loads a copy, and the saved checkpoint stays in the store.</p></noscript>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+<section class="section topics" id="topics"><div class="wrap"><div class="topics-head"><div><p class="kicker">02 / Research areas</p><h2>Topics of interest</h2></div><p>From the architecture of research agents to the evidence behind their results, ARISE welcomes work across the research systems stack.</p></div><div class="cards">
+<article class="card"><span class="num">01 / BUILD</span><h3>Architectures & infrastructure</h3><p>Execution environments, tool integration, and interfaces between agents and shared resources.</p></article>
+<article class="card"><span class="num">02 / MEASURE</span><h3>Efficient research workflows</h3><p>Workload traces, benchmarks, performance models, and optimization of time, cost, and energy.</p></article>
+<article class="card"><span class="num">03 / COORDINATE</span><h3>Orchestration & resources</h3><p>Multi-agent coordination, scheduling, accelerator allocation, and decisions to stop or retry runs.</p></article>
+<article class="card"><span class="num">04 / RECOVER</span><h3>Reliable execution</h3><p>Reproducibility, observability, checkpoints, provenance, failure recovery, and safe retries.</p></article>
+<article class="card"><span class="num">05 / REMEMBER</span><h3>Research memory</h3><p>Persistent experiment knowledge, artifact references, operational guidance, and stale information.</p></article>
+<article class="card"><span class="num">06 / VERIFY</span><h3>Evaluation & verification</h3><p>Replication, held-out evaluation, benchmarking, and the cost and time per validated result.</p></article>
+<article class="card"><span class="num">07 / IMPROVE</span><h3>Recursive self-improvement</h3><p>Evaluating changes to prompts, tools, workflows, and learning algorithms against independent criteria.</p></article>
+<article class="card"><span class="num">08 / OVERSEE</span><h3>Human involvement & safety</h3><p>Human oversight, scientific integrity, security, and the operational costs of intervention.</p></article></div></div></section>
+<section class="section call" id="contribute"><div class="wrap call-grid"><div><p class="kicker">03 / Participate</p><h2>Share what it takes to make research systems work.</h2><p>ARISE aims to bring together researchers, students, and practitioners across performance evaluation, distributed systems, cloud computing, ML infrastructure, and scientific computing.</p><p><a class="agenda-link" href="#agenda">View the tentative agenda →</a></p></div><div class="call-box"><h3>Call for contributions</h3><p>We plan to invite short research, work-in-progress, experience, and position papers on the systems and measurement challenges of autonomous research.</p><ul><li>Submission instructions and review details forthcoming</li><li>Submission and notification dates to be announced</li><li>Publication details subject to SIGMETRICS guidance</li></ul><span class="status">● Call for papers coming soon</span></div></div></section>
+<section class="section" id="dates"><div class="wrap"><p class="kicker">04 / Plan ahead</p><h2>Important dates</h2><p class="lead">The submission timeline will be coordinated with SIGMETRICS registration. Check back for updates.</p><div class="dates"><div class="date"><small>Workshop</small><b>June 7, 2027</b><small>Atlanta, Georgia</small></div><div class="date"><small>Submission deadline</small><b>To be announced</b></div><div class="date"><small>Author notification</small><b>To be announced</b></div></div></div></section>
+<section class="section agenda" id="agenda" aria-labelledby="agenda-title">
+  <div class="wrap agenda-layout">
+    <div>
+      <p class="kicker">June 7, 2027 · Half-day workshop</p>
+      <h2 id="agenda-title">Tentative agenda</h2>
+      <p class="lead">Start time, room, and speakers will be announced once confirmed.</p>
+    </div>
+    <table class="agenda-table" aria-labelledby="agenda-title">
+      <thead>
+        <tr><th scope="col">Session</th><th scope="col">Duration</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Invited talk on operating autonomous research at scale</th><td>30 min</td></tr>
+        <tr><th scope="row">Four contributed talks, including Q&amp;A</th><td>80 min</td></tr>
+        <tr><th scope="row">Break and poster session</th><td>30 min</td></tr>
+        <tr><th scope="row">Invited practitioner talk on a deployed system</th><td>30 min</td></tr>
+        <tr><th scope="row">Panel discussion</th><td>45 min</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section class="section people" id="organizers">
+  <div class="wrap">
+    <p class="kicker">05 / The team</p>
+    <h2>Workshop organizers</h2>
+    <div class="people-grid">
+      <div class="person"><h3>Priyank Gupta</h3><p>Principal Software Engineer, Walmart Global Tech</p></div>
+      <div class="person"><h3>Ajay Paidi</h3><p>Principal Software Engineer, Walmart Global Tech</p></div>
+      <div class="person"><h3>Topojoy Biswas</h3><p>Distinguished Data Scientist, Walmart Global Tech</p></div>
+      <div class="person"><h3>Sriram Kollipara</h3><p>Principal Data Scientist, Walmart Global Tech</p></div>
+      <div class="person"><h3>Ayan Sircar</h3><p>Senior Distinguished Architect, Walmart Global Tech</p></div>
+      <div class="person"><h3>Ruchir Choudhry</h3><p>Associate Fellow Engineer, Walmart Global Tech</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div>
+      <a class="brand" href="#top">ARISE<span>.</span></a>
+      <p>Workshop on Autonomous Research – Infrastructure and Systems Engineering</p>
+      <p>June 7, 2027 · Atlanta · ACM SIGMETRICS 2027</p>
+    </div>
+    <div>
+      <p>Questions? Email the ARISE organizers.</p>
+      <p><a href="mailto:ariseworkshop2027@gmail.com">ariseworkshop2027@gmail.com</a></p>
+      <p><a href="https://www.sigmetrics.org/sigmetrics2027/">Visit SIGMETRICS 2027 ↗</a></p>
+    </div>
+  </div>
+</footer>
+<script>
+  const story = document.querySelector(".research-story");
+  const diagram = story.querySelector(".story-diagram");
+  const nodes = [...story.querySelectorAll("[data-node]")];
+  const notes = [...story.querySelectorAll("[data-note]")].map(note => ({
+    element: note,
+    key: note.dataset.note,
+    initialText: note.textContent
+  }));
+  const slots = new Map([...story.querySelectorAll("[data-slot]")].map(slot => [slot.dataset.slot, slot]));
+  const processes = [...story.querySelectorAll(".story-process")];
+  const processB = story.querySelector('.story-process[data-process="b"]');
+  const agentPending = story.querySelector("[data-agent-pending]");
+  const hypothesis = story.querySelector("[data-hypothesis]");
+  const candidatePlan = story.querySelector("[data-candidate-plan]");
+  const checkpoint = story.querySelector("[data-checkpoint]");
+  const checkpointCopy = story.querySelector("[data-checkpoint-copy]");
+  const evaluation = story.querySelector(".story-evaluation");
+  const caption = story.querySelector(".story-caption");
+  const progress = caption.querySelector(".story-progress");
+  const title = caption.querySelector("h3");
+  const summary = caption.querySelector(".story-summary");
+  const controls = story.querySelector(".story-controls");
+  const back = controls.querySelector(".story-back");
+  const play = controls.querySelector(".story-play");
+  const next = controls.querySelector(".story-next");
+  const timer = controls.querySelector(".story-timer");
+  const timerLabel = timer.querySelector(".story-timer-label");
+  const timerFill = timer.querySelector(".story-timer-fill");
+  const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const processMoveDuration = 480;
+  const stepDuration = 5000;
+
+  const beats = [
+    {
+      title: "Ask the research question",
+      summary: "The researcher sets two criteria: reduce training time and meet the existing quality target.",
+      active: ["researcher"]
+    },
+    {
+      title: "Form a hypothesis",
+      summary: "The agent uses the prior baseline to plan three runs. B tests batch prefetching, A tests larger batches, and C repeats the baseline.",
+      active: ["memory", "agent", "scheduler"],
+      notes: { scheduler: "Two candidates and one baseline" },
+      runs: { a: ["queue", "Queued"], b: ["queue", "Queued"], c: ["queue", "Queued"] }
+    },
+    {
+      title: "A and C get GPU time",
+      summary: "The scheduler sends A to GPU 1 and C to GPU 2. B waits because both GPUs are in use.",
+      active: ["scheduler", "gpu1", "gpu2"],
+      notes: { scheduler: "B is waiting for a GPU", gpu1: "Occupied by A", gpu2: "Occupied by C" },
+      runs: { a: ["gpu1", "Running"], b: ["queue", "Waiting"], c: ["gpu2", "Running"] }
+    },
+    {
+      title: "B starts on GPU 1",
+      summary: "A finishes and frees GPU 1. B starts there and tests prefetching while C continues on GPU 2.",
+      active: ["scheduler", "gpu1", "records"],
+      notes: { scheduler: "Queue cleared", gpu1: "Occupied by B", gpu2: "Occupied by C" },
+      runs: { a: ["records", "Complete"], b: ["gpu1", "Running"], c: ["gpu2", "Running"] }
+    },
+    {
+      title: "Save B’s checkpoint",
+      summary: "GPU 1 writes B’s training state to the checkpoint store. B continues training after the save.",
+      active: ["scheduler", "gpu1", "checkpoint", "records"],
+      notes: { scheduler: "Queue cleared", gpu1: "Occupied by B", gpu2: "Occupied by C", checkpoint: "Saved training state" },
+      checkpointSaved: true,
+      transfer: "save",
+      runs: { a: ["records", "Complete"], b: ["gpu1", "Running"], c: ["gpu2", "Running"] }
+    },
+    {
+      title: "GPU 1’s host crashes",
+      summary: "The scheduler puts B back in the queue. B’s checkpoint stays in the store. C finishes and frees GPU 2.",
+      active: ["scheduler", "gpu1", "checkpoint"],
+      notes: { scheduler: "B ready to resume", gpu1: "Host offline", gpu2: "Available after C", checkpoint: "B’s checkpoint retained" },
+      gpu1Offline: true,
+      checkpointSaved: true,
+      runs: { a: ["records", "Complete"], b: ["queue", "Checkpoint available"], c: ["records", "Complete"] }
+    },
+    {
+      title: "Load a copy on GPU 2",
+      summary: "GPU 2 loads a copy and resumes B from its saved progress. The original checkpoint stays in the store.",
+      active: ["scheduler", "gpu2", "checkpoint"],
+      notes: { scheduler: "B reassigned to GPU 2", gpu1: "Unavailable", gpu2: "Restoring B from saved progress", checkpoint: "Original checkpoint retained" },
+      gpu1Offline: true,
+      checkpointSaved: true,
+      checkpointCopied: true,
+      transfer: "copy",
+      runs: { a: ["records", "Complete"], b: ["gpu2", "Resuming"], c: ["records", "Complete"] }
+    },
+    {
+      title: "Save the execution evidence",
+      summary: "The run records preserve the code, data, settings, and results. B’s record links to its checkpoint and captures recovery time.",
+      active: ["records", "checkpoint"],
+      notes: { scheduler: "All runs complete", gpu1: "Unavailable", gpu2: "Available", checkpoint: "B’s checkpoint retained", records: "B: GPU 1 checkpoint → GPU 2 resume" },
+      gpu1Offline: true,
+      checkpointSaved: true,
+      runs: { a: ["records", "Recorded"], b: ["records", "Checkpoint linked"], c: ["records", "Recorded"] }
+    },
+    {
+      title: "Keep the result that holds up",
+      summary: "A is faster but misses the quality target. B meets the target and beats C on time, including recovery. Research memory saves the finding.",
+      active: ["records", "evaluator", "memory"],
+      notes: { memory: "B’s verified result saved", scheduler: "All runs complete", gpu1: "Unavailable", gpu2: "Available", checkpoint: "B’s checkpoint retained", records: "B: GPU 1 checkpoint → GPU 2 resume", evaluator: "B passes time and quality checks" },
+      gpu1Offline: true,
+      checkpointSaved: true,
+      reviewComplete: true,
+      runs: { a: ["records", "Rejected"], b: ["records", "Kept"], c: ["records", "Reference"] }
+    }
+  ];
+
+  let currentBeat = 0;
+  let playing = false;
+  let frameRequest;
+  let stepStartedAt;
+  let stepRemaining = stepDuration;
+  let activeTransfer;
+
+  function moveProcesses(placements) {
+    const animate = !motionPreference.matches && typeof processes[0].animate === "function";
+    const previousPositions = animate
+      ? processes.map(process => process.hidden ? null : process.getBoundingClientRect())
+      : [];
+
+    processes.forEach(process => {
+      const placement = placements[process.dataset.process];
+      process.getAnimations?.().forEach(animation => animation.cancel());
+      process.hidden = !placement;
+      if (!placement) return;
+
+      const [slot, status] = placement;
+      slots.get(slot).append(process);
+      process.querySelector("span").textContent = status;
+    });
+
+    if (animate) {
+      processes.forEach((process, index) => {
+        const before = previousPositions[index];
+        if (!before || process.hidden) return;
+
+        const after = process.getBoundingClientRect();
+        const dx = before.left - after.left;
+        const dy = before.top - after.top;
+        if (Math.abs(dx) + Math.abs(dy) > 2) {
+          process.animate([
+            { transform: "translate(" + dx + "px, " + dy + "px)" },
+            { transform: "translate(0, 0)" }
+          ], { duration: processMoveDuration, easing: "ease-in-out" });
+        }
+      });
+    }
+  }
+
+  function clearTransfer() {
+    if (!activeTransfer) return;
+
+    const { animation, token, target } = activeTransfer;
+    activeTransfer = null;
+    animation.cancel();
+    token.remove();
+    delete target.dataset.incoming;
+  }
+
+  function animateCheckpoint(source, target, label, delay = 0) {
+    if (motionPreference.matches || typeof diagram.animate !== "function") return;
+
+    const origin = source.getBoundingClientRect();
+    const destination = target.getBoundingClientRect();
+    const frame = diagram.getBoundingClientRect();
+    const token = document.createElement("span");
+    token.className = "story-transfer";
+    token.setAttribute("aria-hidden", "true");
+    token.textContent = label;
+    diagram.append(token);
+    const { width, height } = token.getBoundingClientRect();
+    token.style.left = origin.left - frame.left + (origin.width - width) / 2 + "px";
+    token.style.top = origin.top - frame.top + (origin.height - height) / 2 + "px";
+
+    const dx = destination.left - origin.left + (destination.width - origin.width) / 2;
+    const dy = destination.top - origin.top + (destination.height - origin.height) / 2;
+    target.dataset.incoming = "true";
+    const animation = token.animate([
+      { opacity: 0, transform: "translate(0, 0)" },
+      { opacity: 1, offset: 0.16 },
+      { opacity: 1, transform: "translate(" + dx + "px, " + dy + "px)" }
+    ], { duration: 1050, delay, easing: "ease-in-out", fill: "backwards" });
+    const transfer = { animation, token, target };
+    activeTransfer = transfer;
+    animation.onfinish = () => {
+      if (activeTransfer !== transfer) return;
+
+      activeTransfer = null;
+      token.remove();
+      delete target.dataset.incoming;
+    };
+  }
+
+  function renderBeat(index) {
+    const forward = index > currentBeat;
+    clearTransfer();
+    currentBeat = index;
+    const beat = beats[index];
+    nodes.forEach(node => {
+      node.dataset.highlight = String(beat.active.includes(node.dataset.node));
+      if (node.dataset.node === "gpu1") {
+        node.dataset.workerState = beat.gpu1Offline ? "offline" : "online";
+      }
+    });
+    notes.forEach(({ element, key, initialText }) => {
+      element.textContent = beat.notes?.[key] ?? initialText;
+    });
+    agentPending.hidden = index > 0;
+    hypothesis.hidden = index === 0;
+    candidatePlan.hidden = index === 0;
+    checkpoint.hidden = !beat.checkpointSaved;
+    checkpointCopy.hidden = !beat.checkpointCopied;
+    evaluation.hidden = !beat.reviewComplete;
+    moveProcesses(beat.runs ?? {});
+    if (forward && beat.transfer === "save") {
+      animateCheckpoint(processB, checkpoint, "B checkpoint");
+    } else if (forward && beat.transfer === "copy") {
+      animateCheckpoint(checkpoint, checkpointCopy, "B checkpoint copy", processMoveDuration);
+    }
+    progress.textContent = "Step " + (index + 1) + " of " + beats.length;
+    title.textContent = beat.title;
+    summary.textContent = beat.summary;
+    updatePlaybackControls();
+  }
+
+  function updatePlaybackControls() {
+    back.disabled = currentBeat === 0;
+    next.disabled = currentBeat === beats.length - 1;
+    play.textContent = playing ? "Pause" : next.disabled ? "Replay example"
+      : currentBeat || stepRemaining < stepDuration ? "Resume" : "Play example";
+  }
+
+  function updateTimer() {
+    timer.hidden = !playing && stepRemaining === stepDuration;
+    const seconds = Math.ceil(stepRemaining / 1000);
+    const label = playing ? "Next step in " + seconds + "s" : "Paused · " + seconds + "s to next step";
+    if (timerLabel.textContent !== label) timerLabel.textContent = label;
+    if (!motionPreference.matches) {
+      timerFill.style.transform = "scaleX(" + (1 - stepRemaining / stepDuration) + ")";
+    }
+  }
+
+  function tick(now) {
+    const elapsed = Math.max(0, now - stepStartedAt);
+    stepRemaining = Math.max(0, stepDuration - elapsed);
+    if (stepRemaining === 0) {
+      stepRemaining = stepDuration;
+      stepStartedAt = now;
+      renderBeat(currentBeat + 1);
+      if (currentBeat === beats.length - 1) {
+        setPlaying(false);
+        return;
+      }
+    }
+    updateTimer();
+    frameRequest = window.requestAnimationFrame(tick);
+  }
+
+  function setPlaying(value) {
+    window.cancelAnimationFrame(frameRequest);
+    playing = value;
+    caption.setAttribute("aria-live", playing ? "off" : "polite");
+    if (playing) {
+      stepStartedAt = performance.now() - (stepDuration - stepRemaining);
+      frameRequest = window.requestAnimationFrame(tick);
+    }
+    updatePlaybackControls();
+    updateTimer();
+  }
+
+  function stepBy(offset) {
+    const target = currentBeat + offset;
+    if (target >= 0 && target < beats.length) {
+      stepRemaining = stepDuration;
+      setPlaying(false);
+      renderBeat(target);
+    }
+  }
+
+  play.addEventListener("click", () => {
+    if (playing) {
+      setPlaying(false);
+    } else {
+      if (currentBeat === beats.length - 1) renderBeat(0);
+      setPlaying(true);
+    }
+  });
+
+  back.addEventListener("click", () => stepBy(-1));
+  next.addEventListener("click", () => stepBy(1));
+
+  motionPreference.addEventListener("change", () => {
+    if (motionPreference.matches) {
+      setPlaying(false);
+      clearTransfer();
+      processes.forEach(process => process.getAnimations?.().forEach(animation => animation.cancel()));
+    }
+  });
+  controls.hidden = false;
+  renderBeat(0);
+</script>
+</body></html>
